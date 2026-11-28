@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-quentel1532",
+  "source_url": "https://archive.org/details/Quentel1532EynNeweMET",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Eyn Newe kunstlich moetdelboech alle kunst",
+    "accessionNumber": "24.29(1-32)",
+    "objectDate": "1532",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 5 11/16 x 8 1/16 in. (14.5 x 20.5 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1924",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 85395,
+        "role": "Publisher",
+        "name": "Peter Quentel",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "white-line counted plates n25 to n32 read; clean print"
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Possibly Emil Hirsch(Baron Berg Sale, 1922 #380); Vendor: E. Weyhe , 794 Lexington Ave, NY",
+      "source_url": "https://www.metmuseum.org/art/collection/search/355820"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/355820"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 6b",
+      "source_url": "https://www.metmuseum.org/art/collection/search/355820"
+    }
+  ],
+  "references": [
+    {
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 6b.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/355820",
+      "title": "Bibliographie der Modelbücher",
+      "author_as_listed": "Arthur Lotz",
+      "links": []
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://archive.org/metadata/Quentel1532EynNeweMET",
+      "role": "Internet Archive item metadata",
+      "item_id": "Quentel1532EynNeweMET"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/355820",
+      "role": "Museum object record",
+      "object_id": 355820
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/355820",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "quentel1532",
+    "title": "Eyn newe kunstlich moetdelboech",
+    "author": "",
+    "publisher": "Peter Quentel",
+    "place": "Cologne",
+    "country": "Germany",
+    "year": "1532",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "",
+    "record_url": "https://archive.org/details/Quentel1532EynNeweMET",
+    "rights": "Public Domain",
+    "rights_source": "Met Open Access scans on archive.org (CC0)",
+    "images": "35",
+    "chart_plates": "",
+    "notes": "white-line counted plates n25 to n32 read; clean print",
+    "lat": "50.9375",
+    "lon": "6.9603",
+    "status": "partly digitised (8 charts)",
+    "first_edition": "1527",
+    "copied_from": "quentel1529",
+    "copied_note": "Quentel's later Cologne pattern book"
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}
